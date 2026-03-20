@@ -1,0 +1,229 @@
+// ===== index.html =====
+
+<!-- <!DOCTYPE html>
+
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Polyvalent</title> -->
+
+  <!-- Google Fonts -->
+
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet"> -->
+
+  <!-- Lien CSS externe -->
+
+  <!-- <link rel="stylesheet" href="scp.css">
+</head>
+<body>
+
+<header>
+  <h2>Mon Profil</h2>
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Créateur de solutions entre nature, construction et digital</h1>
+    <p>Je conçois des projets combinant environnement, technique et innovation.</p>
+    <a href="#projets" class="btn">Voir mes projets</a>
+    <a href="#contact" class="btn">Me contacter</a>
+  </div>
+  <div class="hero-img">
+    <img src="https://via.placeholder.com/400" alt="illustration">
+  </div>
+</section>
+
+<section id="competences">
+  <h2>Compétences</h2>
+  <div class="grid">
+    <div class="card">🐾 Soins animaliers</div>
+    <div class="card">🌱 Horticulture</div>
+    <div class="card">🏗️ Génie civil</div>
+    <div class="card">💻 Développement web</div>
+  </div>
+</section>
+
+<section id="projets">
+  <h2>Projets</h2>
+  <div class="grid">
+    <div class="card">Projet Jardin</div>
+    <div class="card">Projet Animalier</div>
+    <div class="card">Projet Construction</div>
+    <div class="card">Projet Web</div>
+  </div>
+</section>
+
+<section id="apropos">
+  <h2>À propos</h2>
+  <p>Profil polyvalent avec des compétences en nature, construction et digital.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Nom" required><br><br>
+    <input type="email" placeholder="Email" required><br><br>
+    <textarea placeholder="Message" required></textarea><br><br>
+    <button class="btn">Envoyer</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Mon Profil</p>
+</footer>
+
+<script>
+  const sections = document.querySelectorAll("section");
+
+  window.addEventListener("scroll", () => {
+    sections.forEach(section => {
+      const position = section.getBoundingClientRect().top;
+      const screenHeight = window.innerHeight;
+
+      if(position < screenHeight - 100) {
+        section.classList.add("show");
+      }
+    });
+  });
+</script>
+
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Polyvalent</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;}
+    body {font-family:'Open Sans', sans-serif;background:#F5F5F5;color:#333;}
+
+```
+header {
+  position:fixed;top:0;width:100%;
+  background:white;padding:15px 30px;
+  display:flex;justify-content:space-between;align-items:center;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+  z-index:1000;
+}
+
+header nav a {
+  margin-left:20px;text-decoration:none;color:#333;font-weight:600;
+}
+
+section {padding:100px 20px;}
+
+.hero {
+  display:flex;align-items:center;justify-content:space-between;
+  min-height:100vh;
+}
+
+.hero-text {max-width:50%;}
+
+h1 {font-family:'Poppins', sans-serif;font-size:40px;margin-bottom:20px;}
+
+.btn {
+  display:inline-block;margin-top:15px;padding:10px 20px;
+  background:#2E7D32;color:white;border-radius:8px;text-decoration:none;
+}
+
+.grid {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;
+}
+
+.card {
+  background:white;padding:20px;border-radius:12px;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover {transform:translateY(-5px);}
+
+footer {
+  text-align:center;padding:20px;background:#2E7D32;color:white;
+}
+```
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Mon Profil</h2>
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Créateur de solutions entre nature, construction et digital</h1>
+    <p>Je conçois des projets combinant environnement, technique et innovation.</p>
+    <a href="#projets" class="btn">Voir mes projets</a>
+    <a href="#contact" class="btn">Me contacter</a>
+  </div>
+  <div>
+    <img src="https://via.placeholder.com/400" alt="illustration">
+  </div>
+</section>
+
+<section id="competences">
+  <h2>Compétences</h2>
+  <div class="grid">
+    <div class="card">🐾 Soins animaliers</div>
+    <div class="card">🌱 Horticulture</div>
+    <div class="card">🏗️ Génie civil</div>
+    <div class="card">💻 Développement web</div>
+  </div>
+</section>
+
+<section id="projets">
+  <h2>Projets</h2>
+  <div class="grid">
+    <div class="card">Projet Jardin</div>
+    <div class="card">Projet Animalier</div>
+    <div class="card">Projet Construction</div>
+    <div class="card">Projet Web</div>
+  </div>
+</section>
+
+<section id="apropos">
+  <h2>À propos</h2>
+  <p>Profil polyvalent avec des compétences en nature, construction et digital.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Nom" required><br><br>
+    <input type="email" placeholder="Email" required><br><br>
+    <textarea placeholder="Message" required></textarea><br><br>
+    <button class="btn">Envoyer</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Mon Profil</p>
+</footer>
+
+</body>
+</html> -->
+
+
+
